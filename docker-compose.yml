@@ -1,0 +1,23 @@
+# NOT verified on the development machine (Docker unavailable). Port is published on loopback only.
+services:
+  vision-vault:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - vv-data:/data
+      - vv-models:/models
+    environment:
+      HF_HUB_OFFLINE: "${HF_HUB_OFFLINE:-1}"
+      VV_DEVICE: "${VV_DEVICE:-auto}"
+    # GPU: requires the NVIDIA Container Toolkit; remove this block for CPU-only hosts.
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+volumes:
+  vv-data:
+  vv-models:

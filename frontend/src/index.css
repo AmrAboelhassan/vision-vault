@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  /* surfaces (graphite) */
+  --color-ink-950: #0d0e11;
+  --color-ink-900: #14161a;
+  --color-ink-850: #1a1d22;
+  --color-ink-800: #20242a;
+  --color-ink-700: #2c3139;
+  --color-ink-600: #3b414b;
+  /* text */
+  --color-fg: #eceef1;
+  --color-fg-muted: #a3a9b3;
+  --color-fg-subtle: #7b828d;
+  /* single accent: lens amber */
+  --color-accent: #f5b445;
+  --color-accent-strong: #ffc65e;
+  --color-accent-ink: #1b1305;
+  /* status (reserved, always with icon + label) */
+  --color-ok: #3fb950;
+  --color-warn: #d29922;
+  --color-bad: #f85149;
+  --color-info: #58a6ff;
+}
+
+/* Chart series colours (validated dark categorical slots 1-3). Kept outside @theme because
+   Tailwind only emits theme variables that a utility class references; charts use them via var(). */
+:root {
+  --color-series-1: #338ced;
+  --color-series-2: #e76624;
+  --color-series-3: #00a888;
+}
+
+:root {
+  color-scheme: dark;
+  background: var(--color-ink-950);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01", "tnum";
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  min-height: 100dvh;
+}
+
+.app-sidebar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  min-width: 0;
+  gap: 0.625rem;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--color-ink-800);
+  background: var(--color-ink-900);
+}
+
+.app-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 0.625rem;
+  min-width: 0;
+}
+
+.app-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+
+.app-nav-link {
+  display: flex;
+  min-width: 0;
+  min-height: 2.75rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.125rem;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+  color: var(--color-fg-muted);
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+
+.app-nav-link:hover {
+  color: var(--color-fg);
+  background: var(--color-ink-850);
+}
+
+.app-nav-link[aria-current="page"] {
+  color: var(--color-fg);
+  background: var(--color-ink-800);
+}
+
+.app-nav-link[aria-current="page"] svg {
+  color: var(--color-accent);
+}
+
+.app-sidebar-footer {
+  display: none;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 30;
+  top: 0.75rem;
+  left: 1rem;
+  transform: translateY(-200%);
+  padding: 0.625rem 0.875rem;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+@media (min-width: 56rem) {
+  .app-shell {
+    grid-template-columns: 14rem minmax(0, 1fr);
+  }
+
+  .app-sidebar {
+    align-self: start;
+    grid-template-rows: auto 1fr auto;
+    gap: 1.5rem;
+    height: 100dvh;
+    overflow-y: auto;
+    padding: 1.25rem 1rem;
+    border-right: 1px solid var(--color-ink-800);
+    border-bottom: 0;
+  }
+
+  .app-nav {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+
+  .app-nav-link {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0.625rem;
+    padding-inline: 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .app-sidebar-footer {
+    display: block;
+    padding: 0.75rem 0.25rem 0;
+    border-top: 1px solid var(--color-ink-800);
+    color: var(--color-fg-muted);
+    font-size: 0.6875rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 55.999rem) {
+  html { scroll-padding-top: 7rem; }
+}
+
+.video-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="range"] {
+  accent-color: var(--color-accent);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--color-ink-600);
+  border-radius: 8px;
+}
+
+@keyframes vv-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.skeleton {
+  background: var(--color-ink-800);
+  animation: vv-pulse 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}

@@ -42,10 +42,45 @@ video_search.py
 multi_cam_indexer(real time).py
 gpu check.py
 import cv2.py
-test*.py
+/test*.py
 
 # OS/editor files
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
+
+# Vision Vault v2 generated data and tooling (never commit)
+data/
+.vv/
+*.sqlite3
+chroma/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+benchmarks/work/
+runtime/
+hf-cache/
+uv-cache/
+thumbs/
+*.sqlite3-*
+*.sqlite
+*.db
+*.safetensors
+*.pth
+*.pt
+*.onnx
+*.m4v
+*.log
+*.tmp
+*.tsbuildinfo
+.aws/
+.ssh/
+*.pem
+*.key
+credentials.json
+benchmarks/retrieval_regression/installed_*.json
+benchmarks/retrieval_regression/reindex_manifest.json
+benchmarks/retrieval_regression/labels.json
+benchmarks/datasets/*.json

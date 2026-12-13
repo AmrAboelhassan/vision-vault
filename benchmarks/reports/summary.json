@@ -1,0 +1,708 @@
+{
+ "generated_utc": "2026-12-13 00:30 UTC",
+ "corpus": "QVHighlights subset (51 dev / 70 test videos, 92 / 105 queries, split by YouTube source)",
+ "notes": [
+  "Scores are cosine similarities between L2-normalised embeddings, not probabilities.",
+  "All tuning (model choice, thresholds, sampling, grouping) used the dev split only; test numbers come from one run of the frozen configuration.",
+  "Hardware: RTX 3060 Laptop 6 GB, i7-12700H, Windows 11, PyTorch 2.5.1+cu121.",
+  "QVHighlights annotations: CC BY-NC-SA 4.0 (research/educational use)."
+ ],
+ "model_comparison": {
+  "title": "Vision model comparison",
+  "split": "test",
+  "note": "Same frames (fixed1+dedup), same queries, cosine metric, temporal grouping (gap 3 s). Quality columns: rank mode (no threshold). FMR/PRR: dev-tuned thresholds. Throughput/VRAM: native preprocessing, batch 32, fp16, measured on dev.",
+  "columns": [
+   {
+    "key": "model",
+    "label": "Model",
+    "fmt": "text"
+   },
+   {
+    "key": "seg_hit5",
+    "label": "Seg Hit@5 (tIoU≥0.5)",
+    "fmt": "3"
+   },
+   {
+    "key": "seg_map",
+    "label": "Seg mAP (tIoU≥0.5)",
+    "fmt": "3"
+   },
+   {
+    "key": "vid_hit1",
+    "label": "Video Hit@1",
+    "fmt": "3"
+   },
+   {
+    "key": "frame_hit1",
+    "label": "Frame Hit@1",
+    "fmt": "3"
+   },
+   {
+    "key": "img_seg_hit5",
+    "label": "Image Seg Hit@5",
+    "fmt": "3"
+   },
+   {
+    "key": "fmr",
+    "label": "False-match rate",
+    "fmt": "3"
+   },
+   {
+    "key": "prr",
+    "label": "Positive rejection",
+    "fmt": "3"
+   },
+   {
+    "key": "fps",
+    "label": "Frames/s",
+    "fmt": "1"
+   },
+   {
+    "key": "text_ms",
+    "label": "Text enc. p50 ms",
+    "fmt": "1"
+   },
+   {
+    "key": "vram",
+    "label": "Peak VRAM MB",
+    "fmt": "int"
+   }
+  ],
+  "rows": [
+   {
+    "model": "CLIP ViT-B/32 (original)",
+    "seg_hit5": 0.5634,
+    "seg_map": 0.3925,
+    "vid_hit1": 0.5493,
+    "frame_hit1": 0.4085,
+    "img_seg_hit5": 0.4,
+    "fmr": 0.2,
+    "prr": 0.1408,
+    "fps": 169.8,
+    "text_ms": 6.55,
+    "vram": 625.3
+   },
+   {
+    "model": "OpenCLIP ViT-B/32 LAION-2B",
+    "seg_hit5": 0.5634,
+    "seg_map": 0.4038,
+    "vid_hit1": 0.6479,
+    "frame_hit1": 0.507,
+    "img_seg_hit5": 0.3333,
+    "fmr": 0.2,
+    "prr": 0.0563,
+    "fps": 257.7,
+    "text_ms": 8.47,
+    "vram": 584.1
+   },
+   {
+    "model": "SigLIP 2 Base/16-224",
+    "seg_hit5": 0.5915,
+    "seg_map": 0.4474,
+    "vid_hit1": 0.7465,
+    "frame_hit1": 0.662,
+    "img_seg_hit5": 0.4667,
+    "fmr": 0.0,
+    "prr": 0.0423,
+    "fps": 177.7,
+    "text_ms": 5.64,
+    "vram": 1807.2
+   }
+  ],
+  "chart_metric": "seg_map"
+ },
+ "sampling": {
+  "title": "Sampling strategies",
+  "split": "dev",
+  "columns": [
+   {
+    "key": "arm",
+    "label": "Sampling arm",
+    "fmt": "text"
+   },
+   {
+    "key": "frames",
+    "label": "Embedded frames",
+    "fmt": "int"
+   },
+   {
+    "key": "per_hour",
+    "label": "Frames / video-hour",
+    "fmt": "int"
+   },
+   {
+    "key": "seg_hit5",
+    "label": "Seg Hit@5 (rank)",
+    "fmt": "3"
+   },
+   {
+    "key": "seg_map",
+    "label": "Seg mAP (rank)",
+    "fmt": "3"
+   },
+   {
+    "key": "vid_hit1",
+    "label": "Video Hit@1",
+    "fmt": "3"
+   },
+   {
+    "key": "tuned_seg_hit5",
+    "label": "Seg Hit@5 (tuned)",
+    "fmt": "3"
+   },
+   {
+    "key": "fmr",
+    "label": "False-match rate",
+    "fmt": "3"
+   }
+  ],
+  "rows": [
+   {
+    "arm": "fixed0.5",
+    "frames": 15165,
+    "per_hour": 7200.0,
+    "seg_hit5": 0.6731,
+    "seg_map": 0.5473,
+    "vid_hit1": 0.8269,
+    "tuned_seg_hit5": 0.6538,
+    "fmr": 0.0
+   },
+   {
+    "arm": "fixed1",
+    "frames": 7584,
+    "per_hour": 3600.7,
+    "seg_hit5": 0.6346,
+    "seg_map": 0.5177,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.6346,
+    "fmr": 0.0
+   },
+   {
+    "arm": "fixed2",
+    "frames": 3794,
+    "per_hour": 1801.3,
+    "seg_hit5": 0.6538,
+    "seg_map": 0.5134,
+    "vid_hit1": 0.8654,
+    "tuned_seg_hit5": 0.5,
+    "fmr": 0.0
+   },
+   {
+    "arm": "fixed5",
+    "frames": 1518,
+    "per_hour": 720.7,
+    "seg_hit5": 0.0,
+    "seg_map": 0.0002,
+    "vid_hit1": 0.8077,
+    "tuned_seg_hit5": 0.0,
+    "fmr": 0.0
+   },
+   {
+    "arm": "hybrid2",
+    "frames": 9809,
+    "per_hour": 4657.1,
+    "seg_hit5": 0.5769,
+    "seg_map": 0.4664,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.6346,
+    "fmr": 0.0833
+   },
+   {
+    "arm": "hybrid4",
+    "frames": 9213,
+    "per_hour": 4374.1,
+    "seg_hit5": 0.4808,
+    "seg_map": 0.3592,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.4808,
+    "fmr": 0.0833
+   },
+   {
+    "arm": "hybrid2-t25",
+    "frames": 10833,
+    "per_hour": 5143.3,
+    "seg_hit5": 0.6346,
+    "seg_map": 0.4804,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.6346,
+    "fmr": 0.0833
+   }
+  ],
+  "note": "SigLIP 2, dev split (51 videos, 2.1 h), text queries. hybrid = periodic floor + HSV-histogram / frame-difference change detection."
+ },
+ "dedup": {
+  "title": "Near-duplicate removal (64-bit pHash, Hamming ≤ 4)",
+  "split": "dev",
+  "columns": [
+   {
+    "key": "arm",
+    "label": "Sampling arm",
+    "fmt": "text"
+   },
+   {
+    "key": "frames",
+    "label": "Embedded frames",
+    "fmt": "int"
+   },
+   {
+    "key": "per_hour",
+    "label": "Frames / video-hour",
+    "fmt": "int"
+   },
+   {
+    "key": "seg_hit5",
+    "label": "Seg Hit@5 (rank)",
+    "fmt": "3"
+   },
+   {
+    "key": "seg_map",
+    "label": "Seg mAP (rank)",
+    "fmt": "3"
+   },
+   {
+    "key": "vid_hit1",
+    "label": "Video Hit@1",
+    "fmt": "3"
+   },
+   {
+    "key": "tuned_seg_hit5",
+    "label": "Seg Hit@5 (tuned)",
+    "fmt": "3"
+   },
+   {
+    "key": "fmr",
+    "label": "False-match rate",
+    "fmt": "3"
+   }
+  ],
+  "rows": [
+   {
+    "arm": "fixed0.5",
+    "frames": 15165,
+    "per_hour": 7200.0,
+    "seg_hit5": 0.6731,
+    "seg_map": 0.5473,
+    "vid_hit1": 0.8269,
+    "tuned_seg_hit5": 0.6538,
+    "fmr": 0.0
+   },
+   {
+    "arm": "fixed1",
+    "frames": 7584,
+    "per_hour": 3600.7,
+    "seg_hit5": 0.6346,
+    "seg_map": 0.5177,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.6346,
+    "fmr": 0.0
+   },
+   {
+    "arm": "hybrid2",
+    "frames": 9809,
+    "per_hour": 4657.1,
+    "seg_hit5": 0.5769,
+    "seg_map": 0.4664,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.6346,
+    "fmr": 0.0833
+   },
+   {
+    "arm": "fixed0.5+dedup",
+    "frames": 11682,
+    "per_hour": 5546.4,
+    "seg_hit5": 0.6154,
+    "seg_map": 0.4991,
+    "vid_hit1": 0.8077,
+    "tuned_seg_hit5": 0.6538,
+    "fmr": 0.0
+   },
+   {
+    "arm": "fixed1+dedup (default)",
+    "frames": 6500,
+    "per_hour": 3086.1,
+    "seg_hit5": 0.6154,
+    "seg_map": 0.5086,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.6346,
+    "fmr": 0.0
+   },
+   {
+    "arm": "hybrid2+dedup",
+    "frames": 9291,
+    "per_hour": 4411.2,
+    "seg_hit5": 0.5769,
+    "seg_map": 0.4659,
+    "vid_hit1": 0.8462,
+    "tuned_seg_hit5": 0.6346,
+    "fmr": 0.0833
+   }
+  ],
+  "note": "Dedup keeps one frame per run of near-identical frames and extends its time coverage, so timestamps of removed frames stay recoverable (max span 4 s)."
+ },
+ "batching": {
+  "title": "Batch size and preprocessing",
+  "split": "dev",
+  "columns": [
+   {
+    "key": "preprocess",
+    "label": "Preprocess",
+    "fmt": "text"
+   },
+   {
+    "key": "batch_size",
+    "label": "Batch",
+    "fmt": "int"
+   },
+   {
+    "key": "frames_per_s",
+    "label": "Frames/s",
+    "fmt": "1"
+   },
+   {
+    "key": "peak_vram_mb",
+    "label": "Peak VRAM MB",
+    "fmt": "int"
+   },
+   {
+    "key": "mean_cos",
+    "label": "Mean cos vs ref",
+    "fmt": "4"
+   },
+   {
+    "key": "min_cos",
+    "label": "Min cos vs ref",
+    "fmt": "4"
+   }
+  ],
+  "rows": [
+   {
+    "preprocess": "native",
+    "batch_size": 1,
+    "frames_per_s": 107.3,
+    "peak_vram_mb": 762.6,
+    "mean_cos": 1.0,
+    "min_cos": 1.0
+   },
+   {
+    "preprocess": "native",
+    "batch_size": 8,
+    "frames_per_s": 173.4,
+    "peak_vram_mb": 788.6,
+    "mean_cos": 0.999997,
+    "min_cos": 0.999907
+   },
+   {
+    "preprocess": "native",
+    "batch_size": 16,
+    "frames_per_s": 143.2,
+    "peak_vram_mb": 818.5,
+    "mean_cos": 0.999997,
+    "min_cos": 0.99994
+   },
+   {
+    "preprocess": "native",
+    "batch_size": 32,
+    "frames_per_s": 120.4,
+    "peak_vram_mb": 877.4,
+    "mean_cos": 0.999997,
+    "min_cos": 0.999962
+   },
+   {
+    "preprocess": "native",
+    "batch_size": 64,
+    "frames_per_s": 129.6,
+    "peak_vram_mb": 996.9,
+    "mean_cos": 0.999997,
+    "min_cos": 0.999962
+   },
+   {
+    "preprocess": "gpu",
+    "batch_size": 1,
+    "frames_per_s": 139.0,
+    "peak_vram_mb": 762.6,
+    "mean_cos": 0.998933,
+    "min_cos": 0.982496
+   },
+   {
+    "preprocess": "gpu",
+    "batch_size": 8,
+    "frames_per_s": 287.8,
+    "peak_vram_mb": 788.6,
+    "mean_cos": 0.998944,
+    "min_cos": 0.982807
+   },
+   {
+    "preprocess": "gpu",
+    "batch_size": 16,
+    "frames_per_s": 312.0,
+    "peak_vram_mb": 818.5,
+    "mean_cos": 0.998943,
+    "min_cos": 0.983292
+   },
+   {
+    "preprocess": "gpu",
+    "batch_size": 32,
+    "frames_per_s": 329.8,
+    "peak_vram_mb": 877.4,
+    "mean_cos": 0.998946,
+    "min_cos": 0.982604
+   },
+   {
+    "preprocess": "gpu",
+    "batch_size": 64,
+    "frames_per_s": 334.4,
+    "peak_vram_mb": 996.9,
+    "mean_cos": 0.998946,
+    "min_cos": 0.982604
+   }
+  ],
+  "note": "SigLIP 2, 1,024 decoded frames in memory, fp16, median of 3 runs (JPEG decode excluded). Reference = native preprocessing at batch 1. Retrieval with GPU preprocessing on dev (fixed1+dedup): Seg Hit@5 0.635 vs 0.615 native."
+ },
+ "grouping": {
+  "title": "Temporal grouping",
+  "split": "dev",
+  "columns": [
+   {
+    "key": "model",
+    "label": "Model",
+    "fmt": "text"
+   },
+   {
+    "key": "grouping",
+    "label": "Segment construction",
+    "fmt": "text"
+   },
+   {
+    "key": "seg_hit5",
+    "label": "Seg Hit@5 (tIoU≥0.5)",
+    "fmt": "3"
+   },
+   {
+    "key": "seg_map",
+    "label": "Seg mAP",
+    "fmt": "3"
+   },
+   {
+    "key": "tiou",
+    "label": "Mean best tIoU@10",
+    "fmt": "3"
+   }
+  ],
+  "rows": [
+   {
+    "model": "CLIP ViT-B/32 (original)",
+    "grouping": "fixed ±1 s window",
+    "seg_hit5": 0.0192,
+    "seg_map": 0.0032,
+    "tiou": 0.0296
+   },
+   {
+    "model": "CLIP ViT-B/32 (original)",
+    "grouping": "temporal grouping + hysteresis",
+    "seg_hit5": 0.3846,
+    "seg_map": 0.263,
+    "tiou": 0.319
+   },
+   {
+    "model": "SigLIP 2 Base/16-224",
+    "grouping": "fixed ±1 s window",
+    "seg_hit5": 0.0192,
+    "seg_map": 0.0036,
+    "tiou": 0.0361
+   },
+   {
+    "model": "SigLIP 2 Base/16-224",
+    "grouping": "temporal grouping + hysteresis",
+    "seg_hit5": 0.6346,
+    "seg_map": 0.527,
+    "tiou": 0.5103
+   }
+  ],
+  "note": "Dev-tuned thresholds, gap 3 s, hysteresis margin 0.02 for both models (fixed1+dedup frames). Same frames and scores; only segment construction differs."
+ },
+ "baseline_vs_final": {
+  "title": "Original system vs. Vision Vault v2",
+  "split": "test",
+  "note": "Original = unmodified indexer.py/searcher.py (CLIP, 2 s sampling, 0.80 distractor-softmax gate, one frame per hit scored as [t-1 s, t+1 s]). Final = the application pipeline (VaultService) with the frozen configuration. Text queries.",
+  "columns": [
+   {
+    "key": "metric",
+    "label": "Metric",
+    "fmt": "text"
+   },
+   {
+    "key": "original",
+    "label": "Original (B01)",
+    "fmt": "3"
+   },
+   {
+    "key": "final",
+    "label": "Vision Vault v2 (B09)",
+    "fmt": "3"
+   }
+  ],
+  "rows": [
+   {
+    "metric": "Segment Hit@5 (tIoU≥0.5)",
+    "original": 0.0141,
+    "final": 0.507,
+    "fmt": "3"
+   },
+   {
+    "metric": "Segment mAP (tIoU≥0.5)",
+    "original": 0.0015,
+    "final": 0.4019,
+    "fmt": "3"
+   },
+   {
+    "metric": "Mean best tIoU@10",
+    "original": 0.0705,
+    "final": 0.4814,
+    "fmt": "3"
+   },
+   {
+    "metric": "Video Hit@1",
+    "original": 0.5352,
+    "final": 0.7183,
+    "fmt": "3"
+   },
+   {
+    "metric": "Frame Hit@1",
+    "original": 0.4225,
+    "final": 0.6338,
+    "fmt": "3"
+   },
+   {
+    "metric": "False-match rate (no-match queries)",
+    "original": 1.0,
+    "final": 0.0,
+    "fmt": "3"
+   },
+   {
+    "metric": "Positive rejection rate",
+    "original": 0.0,
+    "final": 0.0423,
+    "fmt": "3"
+   },
+   {
+    "metric": "Indexing time (s)",
+    "original": 173.41900249989703,
+    "final": 106.78,
+    "fmt": "1"
+   },
+   {
+    "metric": "Indexing speed (× real time)",
+    "original": 60.4,
+    "final": 98.1,
+    "fmt": "1"
+   },
+   {
+    "metric": "Search latency p50 (ms)",
+    "original": 3311.2,
+    "final": 116.9,
+    "fmt": "1"
+   },
+   {
+    "metric": "Search latency p95 (ms)",
+    "original": 4627.8,
+    "final": 140.6,
+    "fmt": "1"
+   },
+   {
+    "metric": "Peak VRAM, indexing (MB)",
+    "original": 313.3994140625,
+    "final": 886,
+    "fmt": "int"
+   },
+   {
+    "metric": "Stored embeddings",
+    "original": 5317,
+    "final": 9113,
+    "fmt": "int"
+   }
+  ]
+ },
+ "categories": {
+  "title": "Quality by query category",
+  "split": "test",
+  "columns": [
+   {
+    "key": "category",
+    "label": "Category",
+    "fmt": "text"
+   },
+   {
+    "key": "n",
+    "label": "Queries",
+    "fmt": "int"
+   },
+   {
+    "key": "seg_hit5",
+    "label": "Seg Hit@5",
+    "fmt": "3"
+   },
+   {
+    "key": "vid_hit1",
+    "label": "Video Hit@1",
+    "fmt": "3"
+   },
+   {
+    "key": "fmr",
+    "label": "False-match rate",
+    "fmt": "3"
+   }
+  ],
+  "rows": [
+   {
+    "category": "action",
+    "n": 21,
+    "seg_hit5": 0.5238,
+    "vid_hit1": 0.619,
+    "fmr": null
+   },
+   {
+    "category": "color_attribute",
+    "n": 12,
+    "seg_hit5": 0.5,
+    "vid_hit1": 0.8333,
+    "fmr": null
+   },
+   {
+    "category": "image_query",
+    "n": 24,
+    "seg_hit5": 0.5333,
+    "vid_hit1": 0.8667,
+    "fmr": 0.1111
+   },
+   {
+    "category": "no_match",
+    "n": 10,
+    "seg_hit5": null,
+    "vid_hit1": null,
+    "fmr": 0.0
+   },
+   {
+    "category": "object",
+    "n": 21,
+    "seg_hit5": 0.381,
+    "vid_hit1": 0.6667,
+    "fmr": null
+   },
+   {
+    "category": "scene",
+    "n": 10,
+    "seg_hit5": 0.6,
+    "vid_hit1": 0.7,
+    "fmr": null
+   },
+   {
+    "category": "spatial_relationship",
+    "n": 7,
+    "seg_hit5": 0.7143,
+    "vid_hit1": 1.0,
+    "fmr": null
+   }
+  ],
+  "note": "Categories with few queries are indicative only."
+ }
+}

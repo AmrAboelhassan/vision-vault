@@ -1,0 +1,8864 @@
+{
+  "costs": {
+    "A-native": {
+      "seconds": 0.964,
+      "frames": 166,
+      "peak_allocated_mib": 798.5
+    },
+    "B-gpu": {
+      "seconds": 0.507,
+      "frames": 166,
+      "peak_allocated_mib": 798.5
+    },
+    "full-native": {
+      "seconds": 1.364,
+      "frames": 166,
+      "peak_allocated_mib": 798.5
+    },
+    "full-gpu": {
+      "seconds": 0.512,
+      "frames": 166,
+      "peak_allocated_mib": 798.5
+    },
+    "region-gpu": {
+      "seconds": 1.419,
+      "frames": 498,
+      "peak_allocated_mib": 798.5
+    },
+    "D-clip-native": {
+      "seconds": 1.376,
+      "frames": 166,
+      "peak_allocated_mib": 337.7
+    },
+    "clip-resized": {
+      "seconds": 0.71,
+      "frames": 166,
+      "peak_allocated_mib": 337.7
+    },
+    "C-gpu-dedup": {
+      "seconds": 0.507,
+      "frames": 166,
+      "peak_allocated_mib": 798.5
+    },
+    "B-gpu-half-second": {
+      "seconds": 0.507,
+      "frames": 166,
+      "peak_allocated_mib": 798.5
+    },
+    "B-gpu-two-second": {
+      "seconds": 0.507,
+      "frames": 166,
+      "peak_allocated_mib": 798.5
+    }
+  },
+  "agreement": {
+    "mean": 0.9997448921203613,
+    "min": 0.9974328875541687
+  },
+  "summary": {
+    "all": {
+      "A-native/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.037,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.158,
+              8
+            ],
+            "segment_recall": [
+              0.167,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "A-native/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.429,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.029,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.267,
+              8
+            ],
+            "segment_recall": [
+              0.412,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.24,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "A-native/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.5,
+              2
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.395,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.375,
+              8
+            ],
+            "hit5": [
+              0.375,
+              8
+            ],
+            "p5_judged": [
+              0.75,
+              4
+            ],
+            "frame_recall": [
+              0.375,
+              8
+            ],
+            "segment_recall": [
+              0.375,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "A-native/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.03,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.395,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.24,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.034,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.158,
+              8
+            ],
+            "segment_recall": [
+              0.167,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.429,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.029,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.267,
+              8
+            ],
+            "segment_recall": [
+              0.412,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.375,
+              8
+            ],
+            "p5_judged": [
+              0.778,
+              3
+            ],
+            "frame_recall": [
+              0.244,
+              8
+            ],
+            "segment_recall": [
+              0.255,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.5,
+              2
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.395,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.25,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.395,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.24,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-native/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.625,
+              8
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.261,
+              8
+            ],
+            "segment_recall": [
+              0.359,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.168,
+              8
+            ],
+            "segment_recall": [
+              0.229,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-native/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.429,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.029,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.269,
+              8
+            ],
+            "segment_recall": [
+              0.392,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.243,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-native/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.5,
+              2
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.374,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.229,
+              8
+            ],
+            "segment_recall": [
+              0.229,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-native/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.263,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.226,
+              8
+            ],
+            "segment_recall": [
+              0.229,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-gpu/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.625,
+              8
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.261,
+              8
+            ],
+            "segment_recall": [
+              0.359,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.168,
+              8
+            ],
+            "segment_recall": [
+              0.229,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-gpu/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.429,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.029,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.269,
+              8
+            ],
+            "segment_recall": [
+              0.392,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.243,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-gpu/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.142,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.374,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.25,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "full-gpu/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.263,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.226,
+              8
+            ],
+            "segment_recall": [
+              0.229,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "region-gpu/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.433,
+              6
+            ],
+            "frame_recall": [
+              0.035,
+              7
+            ],
+            "segment_recall": [
+              0.135,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.625,
+              8
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.261,
+              8
+            ],
+            "segment_recall": [
+              0.338,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.229,
+              8
+            ],
+            "segment_recall": [
+              0.229,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "region-gpu/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.029,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.5,
+              2
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.269,
+              8
+            ],
+            "segment_recall": [
+              0.392,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.25,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "region-gpu/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.029,
+              7
+            ],
+            "segment_recall": [
+              0.177,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.263,
+              8
+            ],
+            "segment_recall": [
+              0.397,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.25,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "region-gpu/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.625,
+              8
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.261,
+              8
+            ],
+            "segment_recall": [
+              0.4,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.229,
+              8
+            ],
+            "segment_recall": [
+              0.229,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "D-clip-native/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.042,
+              7
+            ],
+            "segment_recall": [
+              0.218,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.14,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.75,
+              8
+            ],
+            "hit5": [
+              1.0,
+              8
+            ],
+            "p5_judged": [
+              0.6,
+              10
+            ],
+            "frame_recall": [
+              0.245,
+              8
+            ],
+            "segment_recall": [
+              0.402,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.034,
+              8
+            ],
+            "segment_recall": [
+              0.083,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "D-clip-native/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.571,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.06,
+              7
+            ],
+            "segment_recall": [
+              0.318,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.75,
+              8
+            ],
+            "hit5": [
+              1.0,
+              8
+            ],
+            "p5_judged": [
+              0.6,
+              10
+            ],
+            "frame_recall": [
+              0.247,
+              8
+            ],
+            "segment_recall": [
+              0.445,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.125,
+              8
+            ],
+            "hit5": [
+              0.125,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.047,
+              8
+            ],
+            "segment_recall": [
+              0.062,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "D-clip-native/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.714,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.054,
+              7
+            ],
+            "segment_recall": [
+              0.246,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.14,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.875,
+              8
+            ],
+            "hit5": [
+              1.0,
+              8
+            ],
+            "p5_judged": [
+              0.6,
+              10
+            ],
+            "frame_recall": [
+              0.246,
+              8
+            ],
+            "segment_recall": [
+              0.399,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.125,
+              8
+            ],
+            "hit5": [
+              0.125,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.047,
+              8
+            ],
+            "segment_recall": [
+              0.062,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "D-clip-native/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.571,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.042,
+              7
+            ],
+            "segment_recall": [
+              0.218,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.14,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.875,
+              8
+            ],
+            "hit5": [
+              1.0,
+              8
+            ],
+            "p5_judged": [
+              0.6,
+              10
+            ],
+            "frame_recall": [
+              0.249,
+              8
+            ],
+            "segment_recall": [
+              0.402,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.068,
+              8
+            ],
+            "segment_recall": [
+              0.083,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "clip-resized/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.047,
+              7
+            ],
+            "segment_recall": [
+              0.265,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.14,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.875,
+              8
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.247,
+              8
+            ],
+            "segment_recall": [
+              0.363,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.034,
+              8
+            ],
+            "segment_recall": [
+              0.083,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "clip-resized/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.429,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.046,
+              7
+            ],
+            "segment_recall": [
+              0.253,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.875,
+              8
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.233,
+              8
+            ],
+            "segment_recall": [
+              0.363,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.125,
+              8
+            ],
+            "hit5": [
+              0.125,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.041,
+              8
+            ],
+            "segment_recall": [
+              0.062,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "clip-resized/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.714,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.054,
+              7
+            ],
+            "segment_recall": [
+              0.246,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.75,
+              8
+            ],
+            "hit5": [
+              0.875,
+              8
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.238,
+              8
+            ],
+            "segment_recall": [
+              0.356,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.125,
+              8
+            ],
+            "hit5": [
+              0.125,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.044,
+              8
+            ],
+            "segment_recall": [
+              0.062,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "clip-resized/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.857,
+              7
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.054,
+              7
+            ],
+            "segment_recall": [
+              0.218,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.875,
+              8
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.247,
+              8
+            ],
+            "segment_recall": [
+              0.363,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.061,
+              8
+            ],
+            "segment_recall": [
+              0.083,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.034,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.094,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.263,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.151,
+              8
+            ],
+            "segment_recall": [
+              0.167,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.429,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.029,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.094,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.265,
+              8
+            ],
+            "segment_recall": [
+              0.395,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.375,
+              8
+            ],
+            "p5_judged": [
+              0.778,
+              3
+            ],
+            "frame_recall": [
+              0.194,
+              8
+            ],
+            "segment_recall": [
+              0.255,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.5,
+              2
+            ],
+            "frame_recall": [
+              0.094,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.263,
+              8
+            ],
+            "segment_recall": [
+              0.356,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.199,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.026,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.094,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.263,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.189,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.024,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.25,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.158,
+              8
+            ],
+            "segment_recall": [
+              0.167,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.429,
+              7
+            ],
+            "hit5": [
+              0.714,
+              7
+            ],
+            "p5_judged": [
+              0.486,
+              7
+            ],
+            "frame_recall": [
+              0.02,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.625,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.251,
+              8
+            ],
+            "segment_recall": [
+              0.412,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.375,
+              8
+            ],
+            "p5_judged": [
+              0.778,
+              3
+            ],
+            "frame_recall": [
+              0.248,
+              8
+            ],
+            "segment_recall": [
+              0.255,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.019,
+              7
+            ],
+            "segment_recall": [
+              0.094,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.5,
+              2
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.251,
+              8
+            ],
+            "segment_recall": [
+              0.395,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.25,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.286,
+              7
+            ],
+            "hit5": [
+              0.571,
+              7
+            ],
+            "p5_judged": [
+              0.4,
+              6
+            ],
+            "frame_recall": [
+              0.021,
+              7
+            ],
+            "segment_recall": [
+              0.13,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.143,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.75,
+              8
+            ],
+            "p5_judged": [
+              0.55,
+              8
+            ],
+            "frame_recall": [
+              0.25,
+              8
+            ],
+            "segment_recall": [
+              0.377,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.245,
+              8
+            ],
+            "segment_recall": [
+              0.25,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.286,
+              7
+            ],
+            "p5_judged": [
+              0.333,
+              6
+            ],
+            "frame_recall": [
+              0.027,
+              7
+            ],
+            "segment_recall": [
+              0.083,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.074,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.375,
+              8
+            ],
+            "hit5": [
+              0.5,
+              8
+            ],
+            "p5_judged": [
+              0.475,
+              8
+            ],
+            "frame_recall": [
+              0.115,
+              8
+            ],
+            "segment_recall": [
+              0.226,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              1.0,
+              2
+            ],
+            "frame_recall": [
+              0.11,
+              8
+            ],
+            "segment_recall": [
+              0.146,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.286,
+              7
+            ],
+            "p5_judged": [
+              0.333,
+              6
+            ],
+            "frame_recall": [
+              0.015,
+              7
+            ],
+            "segment_recall": [
+              0.083,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.074,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.5,
+              8
+            ],
+            "p5_judged": [
+              0.475,
+              8
+            ],
+            "frame_recall": [
+              0.117,
+              8
+            ],
+            "segment_recall": [
+              0.262,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.141,
+              8
+            ],
+            "segment_recall": [
+              0.208,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.2,
+              5
+            ],
+            "frame_recall": [
+              0.012,
+              7
+            ],
+            "segment_recall": [
+              0.048,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              0.5,
+              2
+            ],
+            "frame_recall": [
+              0.074,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.5,
+              8
+            ],
+            "hit5": [
+              0.5,
+              8
+            ],
+            "p5_judged": [
+              0.475,
+              8
+            ],
+            "frame_recall": [
+              0.115,
+              8
+            ],
+            "segment_recall": [
+              0.244,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.148,
+              8
+            ],
+            "segment_recall": [
+              0.208,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.286,
+              7
+            ],
+            "p5_judged": [
+              0.333,
+              6
+            ],
+            "frame_recall": [
+              0.016,
+              7
+            ],
+            "segment_recall": [
+              0.083,
+              7
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.143,
+              7
+            ],
+            "hit5": [
+              0.143,
+              7
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.074,
+              7
+            ],
+            "segment_recall": [
+              0.143,
+              7
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.375,
+              8
+            ],
+            "hit5": [
+              0.5,
+              8
+            ],
+            "p5_judged": [
+              0.475,
+              8
+            ],
+            "frame_recall": [
+              0.115,
+              8
+            ],
+            "segment_recall": [
+              0.244,
+              8
+            ],
+            "false_match": [
+              1.0,
+              2
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.25,
+              8
+            ],
+            "hit5": [
+              0.25,
+              8
+            ],
+            "p5_judged": [
+              0.667,
+              3
+            ],
+            "frame_recall": [
+              0.141,
+              8
+            ],
+            "segment_recall": [
+              0.208,
+              8
+            ],
+            "false_match": [
+              0.0,
+              2
+            ]
+          }
+        }
+      }
+    },
+    "mall": {
+      "A-native/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.54,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.086,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "A-native/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.647,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.184,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "A-native/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.413,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "A-native/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.132,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.184,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.54,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.086,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.647,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.184,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.413,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.647,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.184,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-native/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.473,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-native/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.513,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.189,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-native/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.347,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.105,
+              5
+            ],
+            "segment_recall": [
+              0.473,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-native/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.54,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.195,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-gpu/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.473,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-gpu/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.513,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.189,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-gpu/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.105,
+              5
+            ],
+            "segment_recall": [
+              0.473,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "full-gpu/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.54,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.195,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "region-gpu/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "region-gpu/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.373,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "region-gpu/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.132,
+              5
+            ],
+            "segment_recall": [
+              0.587,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "region-gpu/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.373,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.68,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "D-clip-native/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.507,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.197,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.116,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.022,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "D-clip-native/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.1,
+              5
+            ],
+            "segment_recall": [
+              0.613,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.447,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.076,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "D-clip-native/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.105,
+              5
+            ],
+            "segment_recall": [
+              0.613,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.197,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.34,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.076,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "D-clip-native/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.613,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.197,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.473,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.076,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "clip-resized/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.197,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.407,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.022,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "clip-resized/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.453,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.38,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.065,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "clip-resized/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.11,
+              5
+            ],
+            "segment_recall": [
+              0.407,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.07,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "clip-resized/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.373,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.407,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.065,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.131,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.076,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.105,
+              5
+            ],
+            "segment_recall": [
+              0.373,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.131,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.116,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.413,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.131,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.513,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.119,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "C-gpu-dedup/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.121,
+              5
+            ],
+            "segment_recall": [
+              0.48,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.131,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.114,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.055,
+              5
+            ],
+            "segment_recall": [
+              0.373,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.056,
+              5
+            ],
+            "segment_recall": [
+              0.473,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.086,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.064,
+              5
+            ],
+            "segment_recall": [
+              0.44,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.07,
+              5
+            ],
+            "segment_recall": [
+              0.647,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.189,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.069,
+              5
+            ],
+            "segment_recall": [
+              0.413,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.07,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-half-second/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.064,
+              5
+            ],
+            "segment_recall": [
+              0.373,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.2,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.061,
+              5
+            ],
+            "segment_recall": [
+              0.513,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.192,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/raw": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.413,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.043,
+              5
+            ],
+            "segment_recall": [
+              0.1,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/photo": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.373,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.107,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.092,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/sentence": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.347,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.107,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      },
+      "B-gpu-two-second/blend": {
+        "dev": {
+          "rank": {
+            "hit1": [
+              0.8,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.556,
+              9
+            ],
+            "frame_recall": [
+              0.112,
+              5
+            ],
+            "segment_recall": [
+              0.347,
+              5
+            ],
+            "false_match": [
+              1.0,
+              4
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.103,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              4
+            ]
+          }
+        },
+        "verify": {
+          "rank": {
+            "hit1": [
+              1.0,
+              5
+            ],
+            "hit5": [
+              1.0,
+              5
+            ],
+            "p5_judged": [
+              0.5,
+              10
+            ],
+            "frame_recall": [
+              0.123,
+              5
+            ],
+            "segment_recall": [
+              0.58,
+              5
+            ],
+            "false_match": [
+              1.0,
+              5
+            ]
+          },
+          "strict": {
+            "hit1": [
+              0.2,
+              5
+            ],
+            "hit5": [
+              0.2,
+              5
+            ],
+            "p5_judged": [
+              1.0,
+              1
+            ],
+            "frame_recall": [
+              0.092,
+              5
+            ],
+            "segment_recall": [
+              0.2,
+              5
+            ],
+            "false_match": [
+              0.0,
+              5
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "clip-vit-b32": {
+  "text": 0.2919,
+  "_source": "b03_rank_dev.json arm=fixed1 (dev, Youden J on per-query max score)",
+  "image": 0.9119
+ },
+ "openclip-vit-b32-laion2b": {
+  "text": 0.2881,
+  "_source": "b03_rank_dev.json arm=fixed1 (dev, Youden J on per-query max score)",
+  "image": 0.8172
+ },
+ "siglip2-base-p16-224": {
+  "text": 0.1266,
+  "_source": "b03_rank_dev.json arm=fixed1 (dev, Youden J on per-query max score)",
+  "image": 0.906
+ }
+}
